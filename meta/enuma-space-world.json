@@ -1,0 +1,10 @@
+{
+  "id": "enuma-space-world",
+  "version": "v1.0.0",
+  "icon": "🚀",
+  "description": "لعبة فضاء مبنية بـ Rust",
+  "size_bytes": 60900272,
+  "sha256": "3b69a13f11f08ca2c80a2695f4d841cd540686c9c5e120d5d8c0bd278edfc480",
+  "filename": "enuma-space-world-v1.0.0.spk",
+  "built_at": "2026-06-04T17:31:14Z"
+}

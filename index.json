@@ -1,0 +1,413 @@
+{
+  "schema_version": "1",
+  "updated_at": "2026-06-05T11:14:35Z",
+  "packages": [
+    {
+      "id": "afak-mp4",
+      "version": "v1.0.0",
+      "icon": "🎬",
+      "description": "مشغل فيديو بدعم ترجمات متعددة",
+      "author": "Sumer OS Team",
+      "size_bytes": 16014736,
+      "sha256": "ea071d97d55c87fb20db6bbd0d1d151d02c715ca39892a89e13f443fa130ac5f",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/afak-mp4/afak-mp4-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "alkem-converter",
+      "version": "v1.0.0",
+      "icon": "🔄",
+      "description": "محول صيغ ملفات شامل",
+      "author": "Sumer OS Team",
+      "size_bytes": 18950536,
+      "sha256": "86d1613adcbe70d1ffb7e68b2253be30884b95a440281a1a3c1dac02c341ef6c",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/alkem-converter/alkem-converter-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "alwah-notepad",
+      "version": "v1.0.0",
+      "icon": "📜",
+      "description": "محرر نصوص مع تشفير SHA-256",
+      "author": "Sumer OS Team",
+      "size_bytes": 17232376,
+      "sha256": "22bcd72644981b77f7907bee033abe10a22b84f7e1ecad043bc4c0573320c7f6",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/alwah-notepad/alwah-notepad-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "anu-lock",
+      "version": "v1.0.0",
+      "icon": "🔑",
+      "description": "شاشة قفل سومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 15069600,
+      "sha256": "8dc9bd802eb38c41119151acec4c7016f16b8a32a1eca2ebaa3a071484956627",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/anu-lock/anu-lock-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "apsu-wipe",
+      "version": "v1.0.0",
+      "icon": "🔥",
+      "description": "حذف آمن للملفات بخوارزميات Gutmann",
+      "author": "Sumer OS Team",
+      "size_bytes": 17371192,
+      "sha256": "3ed992cef358aeb0e73d70f46fb333d9231c14a0a25dfc7fc856afcca42ed366",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/apsu-wipe/apsu-wipe-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "arena-gamecenter",
+      "version": "v1.0.0",
+      "icon": "🕹️",
+      "description": "مركز الألعاب لسومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 14123040,
+      "sha256": "47c003d80fc36cbf8b89e7393930dc45414238ebeceb093d6562cb9bab389455",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/arena-gamecenter/arena-gamecenter-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "atlas-filemanager",
+      "version": "v1.0.0",
+      "icon": "📁",
+      "description": "مستكشف ملفات متطور",
+      "author": "Sumer OS Team",
+      "size_bytes": 18405520,
+      "sha256": "e3170481c3121490c7ef9f44dc4d248cef5f68118ad19f5552c8d87fd835b094",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/atlas-filemanager/atlas-filemanager-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "cipher-passwordmanager",
+      "version": "v1.0.0",
+      "icon": "🔐",
+      "description": "مدير كلمات مرور مشفّر",
+      "author": "Sumer OS Team",
+      "size_bytes": 19142176,
+      "sha256": "08d8493d09b9b86e870ddf2ebc47a979f604fdef9afbbb92382968d780530477",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/cipher-passwordmanager/cipher-passwordmanager-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "crypta-file2pass",
+      "version": "v1.0.0",
+      "icon": "🔒",
+      "description": "تشفير الملفات بكلمة مرور",
+      "author": "Sumer OS Team",
+      "size_bytes": 21164208,
+      "sha256": "b6182df6b7ab1877008503937fcfbc078e81e4882397dbd13c848ad6cec213cd",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/crypta-file2pass/crypta-file2pass-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "dubbin-printmanager",
+      "version": "v1.0.0",
+      "icon": "🖨️",
+      "description": "مدير الطباعة والطابعات",
+      "author": "Sumer OS Team",
+      "size_bytes": 18926960,
+      "sha256": "1325e5122b390a91d083984ebab55be573cca7662033969607050846ab8e2a62",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/dubbin-printmanager/dubbin-printmanager-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "dub",
+      "version": "v1.0.0",
+      "icon": "📦",
+      "description": "مدير الحزم الرسمي لسومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 2118392,
+      "sha256": "3dd0a5138202bce5cf44992b2176ee550360b5c5f4ad24a3b20ed80087d1227f",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/dub/dub-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "enki-calc",
+      "version": "v1.0.0",
+      "icon": "🧮",
+      "description": "آلة حاسبة علمية متطورة",
+      "author": "Sumer OS Team",
+      "size_bytes": 16660400,
+      "sha256": "515a43e5f1e29d12d7d83f30f48aaf11ec713ea81f6ff863bbfd7515b02cedfe",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/enki-calc/enki-calc-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "enlil-firewall",
+      "version": "v1.0.0",
+      "icon": "🛡️",
+      "description": "جدار ناري للشبكة والمنافذ",
+      "author": "Sumer OS Team",
+      "size_bytes": 18439688,
+      "sha256": "3a6c4d842c7402bcf87c19caaa76939efc020e16e6e08df262f509d0f3590063",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/enlil-firewall/enlil-firewall-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "enuma-space-world",
+      "version": "v1.0.0",
+      "icon": "🚀",
+      "description": "لعبة فضاء ثنائية الأبعاد",
+      "author": "Sumer OS Team",
+      "size_bytes": 60900272,
+      "sha256": "3b69a13f11f08ca2c80a2695f4d841cd540686c9c5e120d5d8c0bd278edfc480",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/enuma-space-world/enuma-space-world-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "erra-fileshare",
+      "version": "v1.0.0",
+      "icon": "🔗",
+      "description": "مشاركة ملفات على الشبكة المحلية",
+      "author": "Sumer OS Team",
+      "size_bytes": 18441048,
+      "sha256": "12d510789dd6ca88df15ad527b288c2ad822c770d8ca73718986bf3f4c3d8737",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/erra-fileshare/erra-fileshare-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "gilgamesh-clean",
+      "version": "v1.0.0",
+      "icon": "🧹",
+      "description": "منظّف ملفات مؤقتة وزائدة",
+      "author": "Sumer OS Team",
+      "size_bytes": 10854168,
+      "sha256": "7ee2378970fb45d72abf7e2a0e8c674f105662401350b6734b1f97697f71e223",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/gilgamesh-clean/gilgamesh-clean-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "girsu-qrcode",
+      "version": "v1.0.0",
+      "icon": "📱",
+      "description": "إنشاء وقراءة رموز QR",
+      "author": "Sumer OS Team",
+      "size_bytes": 19201600,
+      "sha256": "cf53b85ebeaa22b4e36f8493edef266eb0b902216d1133be4a5970398c4f917c",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/girsu-qrcode/girsu-qrcode-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "inanna-tasks",
+      "version": "v1.0.0",
+      "icon": "✅",
+      "description": "مدير مهام بأولويات وتذكيرات",
+      "author": "Sumer OS Team",
+      "size_bytes": 15156016,
+      "sha256": "a205139097908f7db26b31b4cbb43c2388648fd950eeab50902b8d74bcc9e490",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/inanna-tasks/inanna-tasks-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "Ishtar-Backup",
+      "version": "v1.0.0",
+      "icon": "💾",
+      "description": "نسخ احتياطي واستعادة البيانات",
+      "author": "Sumer OS Team",
+      "size_bytes": 17336976,
+      "sha256": "6ebcc4880caea1e56f16fab5f84cd7344b548322430ee47ac0838a44cfae083b",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/Ishtar-Backup/Ishtar-Backup-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "kaspu-moneymanager",
+      "version": "v1.0.0",
+      "icon": "💰",
+      "description": "إدارة الميزانية والمصروفات",
+      "author": "Sumer OS Team",
+      "size_bytes": 16931736,
+      "sha256": "4c8c26ac6db19211b93bbb5b1ecda426d94d6d85100bbfd913c4a339bf67d768",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/kaspu-moneymanager/kaspu-moneymanager-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "kispu-painter",
+      "version": "v1.0.0",
+      "icon": "🎨",
+      "description": "رسام بكسل ولوحة فنية رقمية",
+      "author": "Sumer OS Team",
+      "size_bytes": 18400408,
+      "sha256": "70c2b068eb13f146b4804a4b92a35d93e92c5e17c3db7ca10cf797265cb7acc0",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/kispu-painter/kispu-painter-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "kur-steganography",
+      "version": "v1.0.0",
+      "icon": "🕵️",
+      "description": "إخفاء البيانات داخل الصور",
+      "author": "Sumer OS Team",
+      "size_bytes": 23771520,
+      "sha256": "0f2fcfa13f15245adb78286c1e7d3aff0994a7d39b02490ed242acf3af7c4f20",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/kur-steganography/kur-steganography-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "lens-searchengine",
+      "version": "v1.0.0",
+      "icon": "🔍",
+      "description": "محرك بحث سريع لسطح المكتب",
+      "author": "Sumer OS Team",
+      "size_bytes": 13932240,
+      "sha256": "5a0c9f16206380ad4f6af56854644908b9ba2a0f8271d1dc11feb85a041fd8f7",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/lens-searchengine/lens-searchengine-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "linka-link2phone",
+      "version": "v1.0.0",
+      "icon": "📲",
+      "description": "ربط الهاتف بالحاسوب لاسلكياً",
+      "author": "Sumer OS Team",
+      "size_bytes": 27775624,
+      "sha256": "7eab31efb6aa133a28feda9c57409968271b921b049c74336fb79b0441a0401a",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/linka-link2phone/linka-link2phone-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "memo-clipboard",
+      "version": "v1.0.0",
+      "icon": "📋",
+      "description": "مدير الحافظة الذكي",
+      "author": "Sumer OS Team",
+      "size_bytes": 14216904,
+      "sha256": "8b8b8138411d18d3ba6372b1999eb096c0006486f26fc422cd46c0d5b2a2c8cd",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/memo-clipboard/memo-clipboard-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "nahr-tv",
+      "version": "v1.0.0",
+      "icon": "📺",
+      "description": "مشغل IPTV وبث مباشر",
+      "author": "Sumer OS Team",
+      "size_bytes": 19005320,
+      "sha256": "28407d045948d9ed83110aefa92d6af6f82e82fd1e24987af352d04ada9256c6",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/nahr-tv/nahr-tv-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "prism-screenshot",
+      "version": "v1.0.0",
+      "icon": "📸",
+      "description": "أداة لقطة الشاشة",
+      "author": "Sumer OS Team",
+      "size_bytes": 19399096,
+      "sha256": "bda599708fb055b58814efd47f727417e73a6a4432456f3bd9bede5526051b83",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/prism-screenshot/prism-screenshot-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "raneem-mp3",
+      "version": "v1.0.0",
+      "icon": "🎵",
+      "description": "مشغل موسيقى مع قوائم تشغيل",
+      "author": "Sumer OS Team",
+      "size_bytes": 16347296,
+      "sha256": "7bef05566c8dfffe0ea6282acd314537d59c03583085002664c0a8bd72c5347d",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/raneem-mp3/raneem-mp3-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "shamash-taskmanager",
+      "version": "v1.0.0",
+      "icon": "📊",
+      "description": "مراقبة CPU و RAM والعمليات",
+      "author": "Sumer OS Team",
+      "size_bytes": 15136952,
+      "sha256": "a2c7e4e8368913ecb42472c857893b9a98940902e896eb87544d6a7f11c0f012",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/shamash-taskmanager/shamash-taskmanager-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "tigris-shell",
+      "version": "v1.0.0",
+      "icon": "🐚",
+      "description": "محاكي طرفية تفاعلي",
+      "author": "Sumer OS Team",
+      "size_bytes": 13547040,
+      "sha256": "7c6d64a8329d04640085d8b74a82bd6d0f86de8010ceaca3a3385cbb94243a57",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/tigris-shell/tigris-shell-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "ur-desktop",
+      "version": "v1.0.0",
+      "icon": "🖥️",
+      "description": "بيئة سطح مكتب سومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 19987776,
+      "sha256": "849a32c168656501dfbfcd51617b753f73c4e3995d23d2c41af7f633c6e91630",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/ur-desktop/ur-desktop-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "uruk-chat",
+      "version": "v1.0.0",
+      "icon": "💬",
+      "description": "مراسلة فورية على الشبكة المحلية",
+      "author": "Sumer OS Team",
+      "size_bytes": 18298080,
+      "sha256": "9ad18ee4d222f71e4607c93b1941c80cbfd597acee1e6f8e41b9c96399549f26",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/uruk-chat/uruk-chat-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "zaqura-store",
+      "version": "v1.0.0",
+      "icon": "🏪",
+      "description": "متجر تطبيقات سومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 18204776,
+      "sha256": "6c2f441b64103c084005a63ef3289e272bafd8734328641d46da48ca68521176",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/zaqura-store/zaqura-store-v1.0.0.spk",
+      "is_sumer": true
+    }
+    ,
+    {
+      "id": "ziusudra-compress",
+      "version": "v1.0.0",
+      "icon": "🗜️",
+      "description": "أرشفة وضغط الملفات",
+      "author": "Sumer OS Team",
+      "size_bytes": 17981680,
+      "sha256": "a06e47aa7fa5be2680178d591249d11b19d34b40a4f8b49b91c516c625e61e5e",
+      "download_url": "https://sumer-pkg.rvlb.org/packages/ziusudra-compress/ziusudra-compress-v1.0.0.spk",
+      "is_sumer": true
+    }
+  ]
+}

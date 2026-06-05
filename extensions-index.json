@@ -1,0 +1,18 @@
+{
+  "schema_version": "1",
+  "updated_at": "2026-06-05T01:00:27Z",
+  "extensions": [
+    {
+      "id": "clock-widget",
+      "name": "clock-widget",
+      "version": "v1.0.0",
+      "type": "widget",
+      "icon": "🔌",
+      "description": "إضافة سومر OS",
+      "author": "Sumer OS Team",
+      "size_bytes": 13453816,
+      "sha256": "968b8e992309649998d55df5423441e76fd7166e786a58f5aa0524aaa919c0aa",
+      "download_url": "https://sumer-pkg.rvlb.org/extensions/clock-widget/clock-widget-v1.0.0.sxp"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "alwah-notepad",
+  "version": "v1.0.0",
+  "icon": "📜",
+  "description": "محرر نصوص مع تشفير SHA-256",
+  "size_bytes": 17232376,
+  "sha256": "22bcd72644981b77f7907bee033abe10a22b84f7e1ecad043bc4c0573320c7f6",
+  "filename": "alwah-notepad-v1.0.0.spk",
+  "built_at": "2026-06-04T17:31:12Z"
+}

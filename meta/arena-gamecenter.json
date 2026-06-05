@@ -1,0 +1,10 @@
+{
+  "id": "arena-gamecenter",
+  "version": "v1.0.0",
+  "icon": "🕹️",
+  "description": "مركز الألعاب لسومر OS",
+  "size_bytes": 14123040,
+  "sha256": "47c003d80fc36cbf8b89e7393930dc45414238ebeceb093d6562cb9bab389455",
+  "filename": "arena-gamecenter-v1.0.0.spk",
+  "built_at": "2026-06-04T17:31:13Z"
+}
